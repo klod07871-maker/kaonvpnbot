@@ -1,0 +1,2 @@
+{ "name": "kaon-vpn-bot", "private": true, "type": "module",
+  "dependencies": { "@netlify/blobs": "^10", "@netlify/functions": "^5" } }
